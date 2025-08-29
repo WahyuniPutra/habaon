@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tim Kami</title>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --primary: #e8ffd7;
+        --secondary: #93da97;
+      }
+      body {
+        background-color: var(--primary);
+      }
+      .bg-primary {
+        background-color: var(--primary) !important;
+      }
+      .bg-secondary {
+        background-color: var(--secondary) !important;
+      }
+      .text-primary {
+        color: var(--primary) !important;
+      }
+      .text-secondary {
+        color: var(--secondary) !important;
+      }
+      .border-secondary {
+        border-color: var(--secondary) !important;
+      }
+      .hover\:bg-secondary:hover {
+        background-color: var(--secondary) !important;
+      }
+      .hover\:text-secondary:hover {
+        color: var(--secondary) !important;
+      }
+    </style>
+  </head>
+  <body class="font-sans bg-primary">
+    <!-- Loading Overlay -->
+    <div
+      id="loading-overlay"
+      class="fixed inset-0 bg-white bg-opacity-80 flex items-center justify-center z-50 hidden"
+    >
+      <div
+        class="animate-spin rounded-full h-16 w-16 border-t-4 border-secondary border-solid"
+      ></div>
+    </div>
+    <!-- Header -->
+    <header class="bg-primary shadow-md fixed w-full top-0 z-40">
+      <nav
+        class="container mx-auto px-4 py-4 flex justify-between items-center"
+      >
+        <h1 class="text-2xl font-bold text-secondary">GAMAGRI</h1>
+        <!-- Desktop Nav -->
+        <div class="space-x-6 hidden md:flex" id="nav-links">
+          <a
+            href="index.html"
+            class="nav-link hover:text-secondary hover:underline hover:scale-105 transition duration-200"
+            >Beranda</a
+          >
+          <a
+            href="tim.html"
+            class="nav-link hover:text-secondary hover:underline hover:scale-105 transition duration-200"
+            >Tim Kami</a
+          >
+          <a
+            href="kontak.html"
+            class="nav-link hover:text-secondary hover:underline hover:scale-105 transition duration-200"
+            >Kontak</a
+          >
+        </div>
+        <!-- Hamburger -->
+        <button id="menu-btn" class="md:hidden focus:outline-none">
+          <svg
+            class="w-7 h-7 text-secondary"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M4 6h16M4 12h16M4 18h16"
+            />
+          </svg>
+        </button>
+      </nav>
+      <!-- Mobile Nav -->
+      <div
+        id="mobile-menu"
+        class="md:hidden fixed top-16 left-0 w-full bg-primary shadow-lg z-50 hidden"
+      >
+        <div class="flex flex-col space-y-4 p-4">
+          <a
+            href="index.html"
+            class="nav-link hover:text-secondary hover:underline hover:scale-105 transition duration-200"
+            >Beranda</a
+          >
+          <a
+            href="tim.html"
+            class="nav-link hover:text-secondary hover:underline hover:scale-105 transition duration-200"
+            >Tim Kami</a
+          >
+          <a
+            href="kontak.html"
+            class="nav-link hover:text-secondary hover:underline hover:scale-105 transition duration-200"
+            >Kontak</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <div class="relative h-64 sm:h-80 md:h-96 bg-secondary mt-16">
+      <!-- Banner untuk mobile -->
+      <img
+        src="assets/images/banner-mobile.png"
+        alt="Banner Mobile"
+        class="w-full h-full object-cover block sm:hidden"
+        style="opacity: 1"
+      />
+      <!-- Banner untuk desktop/tablet -->
+      <img
+        src="assets/images/banner-web.png"
+        alt="Banner Desktop"
+        class="w-full h-full object-cover hidden sm:block"
+        style="opacity: 1"
+      />
+      <div class="absolute inset-0 flex items-center justify-center"></div>
+    </div>
+
+    <!-- Tim Kami Section -->
+    <div class="container mx-auto px-4 py-24 sm:py-28">
+      <div class="max-w-4xl mx-auto">
+        <h2
+          class="text-2xl sm:text-3xl font-bold mb-8 text-secondary text-center"
+        >
+          Tim Kami
+        </h2>
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8"
+        >
+          <!-- Team Member 1 -->
+          <div
+            class="bg-white rounded-lg shadow-lg p-6 flex flex-col items-center hover:shadow-2xl hover:scale-105 hover:bg-secondary/20 transition duration-200"
+          >
+            <img
+              src="assets/images/team1.png"
+              alt="Team 1"
+              class="w-32 h-32 object-cover rounded-full mb-4"
+            />
+            <h4 class="font-bold text-lg mb-1 text-secondary">
+              Wilson Jefriyanto, M.Si.
+            </h4>
+            <p class="text-gray-500 text-center mb-2">Dosen Pendamping</p>
+            <p class="text-gray-600 text-center text-sm">
+              Fakultas Matematika dan Ilmu Pengetahuan Alam, Universitas
+              Palangka Raya.
+            </p>
+          </div>
+          <!-- Team Member 2 -->
+          <div
+            class="bg-white rounded-lg shadow-lg p-6 flex flex-col items-center hover:shadow-2xl hover:scale-105 hover:bg-secondary/20 transition duration-200"
+          >
+            <img
+              src="assets/images/team2.png"
+              alt="Team 2"
+              class="w-32 h-32 object-cover rounded-full mb-4"
+            />
+            <h4 class="font-bold text-lg mb-1 text-secondary">
+              Daniel M. Garang
+            </h4>
+            <p class="text-gray-500 text-center mb-2">Ketua Tim</p>
+            <p class="text-gray-600 text-center text-sm">
+              Fisika 2021, Fakultas Matematika dan Ilmu Pengetahuan Alam,
+              Universitas Palangka Raya.
+            </p>
+          </div>
+          <!-- Team Member 3 -->
+          <div
+            class="bg-white rounded-lg shadow-lg p-6 flex flex-col items-center hover:shadow-2xl hover:scale-105 hover:bg-secondary/20 transition duration-200"
+          >
+            <img
+              src="assets/images/team3.png"
+              alt="Team 3"
+              class="w-32 h-32 object-cover rounded-full mb-4"
+            />
+            <h4 class="font-bold text-lg mb-1 text-secondary">
+              Sandy W. Simatupang
+            </h4>
+            <p class="text-gray-500 text-center mb-2">Anggota 1</p>
+            <p class="text-gray-600 text-center text-sm">
+              Teknik Informatika 2022, Fakultas Teknik, Universitas Palangka
+              Raya.
+            </p>
+          </div>
+          <!-- Team Member 4 -->
+          <div
+            class="bg-white rounded-lg shadow-lg p-6 flex flex-col items-center hover:shadow-2xl hover:scale-105 hover:bg-secondary/20 transition duration-200"
+          >
+            <img
+              src="assets/images/team4.png"
+              alt="Team 4"
+              class="w-32 h-32 object-cover rounded-full mb-4"
+            />
+            <h4 class="font-bold text-lg mb-1 text-secondary">Wahyuni Putra</h4>
+            <p class="text-gray-500 text-center mb-2">Anggota 2</p>
+            <p class="text-gray-600 text-center text-sm">
+              Teknik Informatika 2022, Fakultas Teknik, Universitas Palangka
+              Raya.
+            </p>
+          </div>
+          <!-- Team Member 5 -->
+          <div
+            class="bg-white rounded-lg shadow-lg p-6 flex flex-col items-center hover:shadow-2xl hover:scale-105 hover:bg-secondary/20 transition duration-200"
+          >
+            <img
+              src="assets/images/team5.png"
+              alt="Team 5"
+              class="w-32 h-32 object-cover rounded-full mb-4"
+            />
+            <h4 class="font-bold text-lg mb-1 text-secondary">
+              Lastri T. B. Sitohang
+            </h4>
+            <p class="text-gray-500 text-center mb-2">Anggota 3</p>
+            <p class="text-gray-600 text-center text-sm">
+              Teknologi Industri Pertanian 2023, Fakultas Pertanian, Universitas
+              Palangka Raya.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-secondary text-white py-8 sm:py-12">
+      <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+          <div>
+            <h4 class="text-lg sm:text-xl font-bold mb-2 sm:mb-4">GAMAGRI</h4>
+            <p class="text-primary">Gambut Smart Agriculture</p>
+          </div>
+          <div>
+            <h4 class="text-lg sm:text-xl font-bold mb-2 sm:mb-4">Kontak</h4>
+            <p class="text-primary">Email: gamagriupr@gmail.com</p>
+            <p class="text-primary">Instagram: @gamagri.upr</p>
+            <p class="text-primary">
+              Alamat: Kampus UPR Tunjung Nyaho, Jalan Yos Sudarso, Palangka
+              Raya, Kalimantan Tengah, 73111
+            </p>
+          </div>
+          <div>
+            <h4 class="text-lg sm:text-xl font-bold mb-2 sm:mb-4">
+              Sosial Media
+            </h4>
+            <div class="flex space-x-4">
+              <a
+                href="https://www.tiktok.com/@gamagri.upr?_t=ZS-8xohFNyD4Q1&_r=1"
+                class="text-primary hover:text-white hover:scale-110 transition duration-200"
+                >TikTok</a
+              >
+              <a
+                href="https://www.instagram.com/gamagri.upr/"
+                class="text-primary hover:text-white hover:scale-110 transition duration-200"
+                >Instagram</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- Script for mobile menu & loading -->
+    <script>
+      // Hamburger menu
+      const menuBtn = document.getElementById("menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+
+      // Loading overlay on navigation
+      const navLinks = document.querySelectorAll(".nav-link");
+      const loadingOverlay = document.getElementById("loading-overlay");
+      navLinks.forEach((link) => {
+        link.addEventListener("click", function (e) {
+          // Only show loading if navigating to another page
+          if (link.href && !link.href.endsWith(window.location.pathname)) {
+            loadingOverlay.classList.remove("hidden");
+          }
+        });
+      });
+      // Hide loading overlay after page load
+      window.addEventListener("pageshow", () => {
+        loadingOverlay.classList.add("hidden");
+      });
+    </script>
+  </body>
+</html>

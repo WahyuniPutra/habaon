@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GAMAGRI - Kontak</title>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --primary: #e8ffd7;
+        --secondary: #93da97;
+      }
+      body {
+        background-color: var(--primary);
+      }
+      .bg-primary {
+        background-color: var(--primary) !important;
+      }
+      .bg-secondary {
+        background-color: var(--secondary) !important;
+      }
+      .text-primary {
+        color: var(--primary) !important;
+      }
+      .text-secondary {
+        color: var(--secondary) !important;
+      }
+      .border-secondary {
+        border-color: var(--secondary) !important;
+      }
+      .hover\:bg-secondary:hover {
+        background-color: var(--secondary) !important;
+      }
+      .hover\:text-secondary:hover {
+        color: var(--secondary) !important;
+      }
+    </style>
+  </head>
+  <body class="font-sans bg-primary">
+    <!-- Loading Overlay -->
+    <div
+      id="loading-overlay"
+      class="fixed inset-0 bg-white bg-opacity-80 flex items-center justify-center z-50 hidden"
+    >
+      <div
+        class="animate-spin rounded-full h-16 w-16 border-t-4 border-secondary border-solid"
+      ></div>
+    </div>
+    <!-- Header -->
+    <header class="bg-primary shadow-md fixed w-full top-0 z-50">
+      <nav
+        class="container mx-auto px-4 py-4 flex justify-between items-center"
+      >
+        <h1 class="text-2xl font-bold text-secondary">GAMAGRI</h1>
+        <div class="space-x-6 hidden md:flex" id="nav-links">
+          <a
+            href="index.html"
+            class="nav-link hover:text-secondary hover:underline hover:scale-105 transition duration-200"
+            >Beranda</a
+          >
+          <a
+            href="tim.html"
+            class="nav-link hover:text-secondary hover:underline hover:scale-105 transition duration-200"
+            >Tim Kami</a
+          >
+          <a
+            href="kontak.html"
+            class="nav-link hover:text-secondary hover:underline hover:scale-105 transition duration-200"
+            >Kontak</a
+          >
+        </div>
+        <!-- Hamburger -->
+        <button id="menu-btn" class="md:hidden focus:outline-none">
+          <svg
+            class="w-7 h-7 text-secondary"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M4 6h16M4 12h16M4 18h16"
+            />
+          </svg>
+        </button>
+      </nav>
+      <!-- Mobile Nav -->
+      <div
+        id="mobile-menu"
+        class="md:hidden fixed top-16 left-0 w-full bg-primary shadow-lg z-50 hidden"
+      >
+        <div class="flex flex-col space-y-4 p-4">
+          <a
+            href="index.html"
+            class="nav-link hover:text-secondary hover:underline hover:scale-105 transition duration-200"
+            >Beranda</a
+          >
+          <a
+            href="tim.html"
+            class="nav-link hover:text-secondary hover:underline hover:scale-105 transition duration-200"
+            >Tim Kami</a
+          >
+          <a
+            href="kontak.html"
+            class="nav-link hover:text-secondary hover:underline hover:scale-105 transition duration-200"
+            >Kontak</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <!-- Banner -->
+
+    <div class="relative h-64 sm:h-80 md:h-96 bg-secondary mt-16">
+      <!-- Banner untuk mobile -->
+      <img
+        src="assets/images/banner-mobile.png"
+        alt="Banner Mobile"
+        class="w-full h-full object-cover block sm:hidden"
+        style="opacity: 1"
+      />
+      <!-- Banner untuk desktop/tablet -->
+      <img
+        src="assets/images/banner-web.png"
+        alt="Banner Desktop"
+        class="w-full h-full object-cover hidden sm:block"
+        style="opacity: 1"
+      />
+      <div class="absolute inset-0 flex items-center justify-center"></div>
+    </div>
+
+    <!-- Kontak Form -->
+    <div class="container mx-auto px-4 py-24 sm:py-32">
+      <div
+        class="max-w-2xl mx-auto bg-white rounded-lg shadow-lg p-6 sm:p-10 mt-8 hover:shadow-2xl hover:scale-105 hover:bg-secondary/20 transition duration-200"
+      >
+        <h2
+          class="text-2xl sm:text-3xl font-bold mb-8 text-secondary text-center"
+        >
+          Hubungi Kami
+        </h2>
+        <div class="space-y-6 mb-12">
+          <div>
+            <label class="block text-gray-700 mb-2" for="name">Nama</label>
+            <input
+              type="text"
+              id="name"
+              class="form-input w-full px-4 py-2 border rounded focus:ring-2 focus:ring-secondary focus:outline-none hover:border-secondary transition"
+              required
+            />
+          </div>
+          <div>
+            <label class="block text-gray-700 mb-2" for="message">Pesan</label>
+            <textarea
+              id="message"
+              rows="4"
+              class="form-input w-full px-4 py-2 border rounded focus:ring-2 focus:ring-secondary focus:outline-none hover:border-secondary transition"
+              required
+            ></textarea>
+          </div>
+          <a
+            id="wa-link"
+            href="#"
+            target="_blank"
+            class="w-full bg-secondary text-white px-6 py-3 rounded block text-center hover:bg-secondary/80 hover:scale-105 hover:shadow-xl active:bg-secondary transition font-semibold"
+          >
+            Chat via WhatsApp
+          </a>
+        </div>
+
+        <!-- Google Maps -->
+        <div class="w-full">
+          <h3 class="text-2xl font-bold mb-4 text-center text-secondary">
+            Lokasi Kami
+          </h3>
+          <div class="w-full h-72 sm:h-96 rounded overflow-hidden shadow-lg">
+            <iframe
+              width="100%"
+              height="100%"
+              frameborder="0"
+              style="border: 0"
+              allowfullscreen
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=Universitas%20Palangka%20Raya&t=&z=13&ie=UTF8&iwloc=&output=embed"
+            ></iframe>
+          </div>
+          <!-- INSTAGRAM TIKTOK Section -->
+          <div class="max-w-2xl mx-auto mt-12">
+            <h3
+              class="text-xl sm:text-2xl font-bold mb-6 text-secondary text-center"
+            >
+              Temui Kami di Sosial Media
+            </h3>
+            <div class="flex justify-center gap-8">
+              <!-- Instagram -->
+              <a
+                href="https://www.instagram.com/gamagri.upr/"
+                target="_blank"
+                class="flex flex-col items-center group"
+                aria-label="Instagram GAMAGRI"
+              >
+                <svg
+                  class="w-12 h-12 text-secondary group-hover:text-pink-500 transition"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5A4.25 4.25 0 0 0 20.5 16.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zm4.25 3.25a5.25 5.25 0 1 1 0 10.5 5.25 5.25 0 0 1 0-10.5zm0 1.5a3.75 3.75 0 1 0 0 7.5 3.75 3.75 0 0 0 0-7.5zm5.25.75a1 1 0 1 1-2 0 1 1 0 0 1 2 0z"
+                  />
+                </svg>
+                <span
+                  class="mt-2 text-secondary group-hover:text-pink-500 transition font-semibold"
+                  >Instagram</span
+                >
+              </a>
+              <!-- TikTok -->
+              <a
+                href="https://www.tiktok.com/@gamagri.upr?_t=ZS-8xohFNyD4Q1&_r=1"
+                target="_blank"
+                class="flex flex-col items-center group"
+                aria-label="TikTok GAMAGRI"
+              >
+                <svg
+                  class="w-12 h-12 text-secondary group-hover:text-black transition"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M12.5 2h3a1 1 0 0 1 1 1v2.5a4.5 4.5 0 0 0 4.5 4.5h1a1 1 0 0 1 1 1v3a8.5 8.5 0 1 1-8.5-8.5zm2 2v1.5A6.5 6.5 0 1 1 21 12.5h-1.5A6.5 6.5 0 1 1 14.5 4z"
+                  />
+                </svg>
+                <span
+                  class="mt-2 text-secondary group-hover:text-black transition font-semibold"
+                  >TikTok</span
+                >
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-secondary text-white py-8 sm:py-12">
+      <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+          <div>
+            <h4 class="text-lg sm:text-xl font-bold mb-2 sm:mb-4">GAMAGRI</h4>
+            <p class="text-primary">Gambut Smart Agriculture</p>
+          </div>
+          <div>
+            <h4 class="text-lg sm:text-xl font-bold mb-2 sm:mb-4">Kontak</h4>
+            <p class="text-primary">Email: gamagriupr@gmail.com</p>
+            <p class="text-primary">Instagram: @gamagri.upr</p>
+            <p class="text-primary">
+              Alamat: Kampus UPR Tunjung Nyaho, Jalan Yos Sudarso, Palangka
+              Raya, Kalimantan Tengah, 73111
+            </p>
+          </div>
+          <div>
+            <h4 class="text-lg sm:text-xl font-bold mb-2 sm:mb-4">
+              Sosial Media
+            </h4>
+            <div class="flex space-x-4">
+              <a
+                href="https://www.tiktok.com/@gamagri.upr?_t=ZS-8xohFNyD4Q1&_r=1"
+                class="text-primary hover:text-white hover:scale-110 transition duration-200"
+                >TikTok</a
+              >
+              <a
+                href="https://www.instagram.com/gamagri.upr/"
+                class="text-primary hover:text-white hover:scale-110 transition duration-200"
+                >Instagram</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Script for mobile menu & loading -->
+    <script>
+      // Hamburger menu
+      const menuBtn = document.getElementById("menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+      if (menuBtn) {
+        menuBtn.addEventListener("click", () => {
+          mobileMenu.classList.toggle("hidden");
+        });
+      }
+
+      // Loading overlay on navigation
+      const navLinks = document.querySelectorAll(".nav-link");
+      const loadingOverlay = document.getElementById("loading-overlay");
+      navLinks.forEach((link) => {
+        link.addEventListener("click", function (e) {
+          // Only show loading if navigating to another page
+          if (link.href && !link.href.endsWith(window.location.pathname)) {
+            loadingOverlay.classList.remove("hidden");
+          }
+        });
+      });
+      // Hide loading overlay after page load
+      window.addEventListener("pageshow", () => {
+        loadingOverlay.classList.add("hidden");
+      });
+
+      document
+        .getElementById("wa-link")
+        .addEventListener("click", function (e) {
+          e.preventDefault();
+          const name = document.getElementById("name").value.trim();
+          const message = document.getElementById("message").value.trim();
+          if (!name || !message) {
+            alert("Mohon isi nama dan pesan terlebih dahulu.");
+            return;
+          }
+          const waNumber = "6281347844591"; // Ganti dengan nomor WhatsApp tujuan, format internasional tanpa +
+          const text = encodeURIComponent(`Halo, saya ${name}.\n${message}`);
+          const waUrl = `https://wa.me/${waNumber}?text=${text}`;
+          window.open(waUrl, "_blank");
+        });
+    </script>
+  </body>
+</html>
